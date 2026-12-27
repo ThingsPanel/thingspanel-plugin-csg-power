@@ -1,0 +1,14 @@
+南方电网适配器来源与修改声明
+============================
+
+本连接器的南网在线只读 API 路径、授权请求头及户号/读数字段映射，参考并改写自：
+
+- 上游项目：MiHomeHub
+- 上游文件：Services/Utilities/CsgUtilityProvider.cs
+- 文件版权声明：Copyright (C) 2026 Feiyu
+- 上游提交：a73bd5937b8a4578ea0eda41739b5fb4fdfba292
+- 上游许可证：GNU GPL version 3 only（GPL-3.0-only）
+
+本地修改将上游 .NET 适配器改写为 ThingsPanel Go connector driver，仅保留已授权会话、户号发现、余额/欠费与昨日用电量只读采集。未移植短信登录、密码加密、年度账单、历史补拉、缴费或其他写操作。`live/sim.py` 是为本连接器编写的独立测试模拟器，不访问上游服务。
+
+本仓库整体受 GPL-3.0-only 约束，许可全文见 LICENSE。分发时需遵守该许可证，包括提供对应版本完整源代码。

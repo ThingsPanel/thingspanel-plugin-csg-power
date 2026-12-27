@@ -1,0 +1,15 @@
+{
+  "config": {
+    "source_id": "lab-csg-power",
+    "auth_token": "sim-authorized-session",
+    "cust_number": "sim-customer-1",
+    "test_base_url": "http://sim-csg-power:18095/ucs/ma/zt"
+  },
+  "remote_id": "sim-account-001",
+  "expected": {
+    "balance_yuan": 18.75,
+    "arrears_yuan": 0.0,
+    "yesterday_kwh": 3.25
+  },
+  "boundary": "仅对应本目录 live/sim.py 的标准库模拟器数据，不代表真实南网账户；正式构建固定请求 https://95598.csg.cn/ucs/ma/zt/"
+}
