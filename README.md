@@ -1,4 +1,6 @@
-# ThingsPanel 南方电网只读连接器
+# ThingsPanel 南方电网连接器
+
+[在 ThingsPanel 资源中心查看南方电网用电账户的接入说明](https://r.thingspanel.cn/marketplace/plugins/device/csg-power)
 
 本连接器使用南网在线（95598.csg.cn）已授权会话，发现该会话绑定的用电户号，并读取余额、欠费和昨日用电量。它不发送验证码、不执行登录、不缴费，也不提供写入操作。
 
